@@ -1,0 +1,19 @@
+# Tells Render how to run ribbon. No secrets in here: Render asks for them when you create it.
+services:
+  - type: web
+    name: ribbon
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/config
+    envVars:
+      - key: GEMINI_API_KEY   # your Gemini key
+        sync: false
+      - key: RIBBON_CODE      # a private word you make up: 8 or more letters and numbers
+        sync: false
+      - key: RIBBON_DAILY     # most photos a day; starts again when the server has slept
+        value: "100"
+      - key: RIBBON_PAID      # change to "1" after turning on billing for Gemini
+        value: "0"

@@ -1,0 +1,270 @@
+[
+{
+"name": "lemon squash",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+207,
+28,
+304,
+98
+]
+},
+{
+"name": "lemonade",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+211,
+95,
+306,
+161
+]
+},
+{
+"name": "Coca-Cola",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+226,
+233,
+310,
+338
+]
+},
+{
+"name": "eggs",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+136,
+523,
+235,
+775
+]
+},
+{
+"name": "eggs",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+370,
+513,
+483,
+762
+]
+},
+{
+"name": "seafood sauce",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+368,
+122,
+419,
+175
+]
+},
+{
+"name": "fruit juice",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+383,
+307,
+447,
+411
+]
+},
+{
+"name": "gummy worms",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+419,
+874,
+523,
+999
+]
+},
+{
+"name": "green grapes",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+507,
+85,
+592,
+219
+]
+},
+{
+"name": "feta cheese",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+466,
+221,
+570,
+298
+]
+},
+{
+"name": "burger patties",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+615,
+61,
+701,
+261
+]
+},
+{
+"name": "cheese slices",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+597,
+273,
+696,
+471
+]
+},
+{
+"name": "sliced bread",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+494,
+502,
+655,
+608
+]
+},
+{
+"name": "sliced bread",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+537,
+563,
+679,
+722
+]
+},
+{
+"name": "brown baked loaf in plastic",
+"status": "unsure",
+"guesses": [
+"banana bread",
+"fruit loaf",
+"muffins"
+],
+"evidence": "",
+"box_2d": [
+671,
+829,
+831,
+987
+]
+},
+{
+"name": "leafy green bunch",
+"status": "unsure",
+"guesses": [
+"parsley",
+"cilantro",
+"coriander"
+],
+"evidence": "",
+"box_2d": [
+712,
+73,
+790,
+267
+]
+},
+{
+"name": "carrots",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+717,
+240,
+792,
+362
+]
+},
+{
+"name": "pale green leafy head",
+"status": "unsure",
+"guesses": [
+"cabbage",
+"iceberg lettuce",
+"lettuce"
+],
+"evidence": "",
+"box_2d": [
+688,
+336,
+755,
+467
+]
+},
+{
+"name": "apples",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+766,
+75,
+929,
+381
+]
+},
+{
+"name": "yellow citrus fruit",
+"status": "unsure",
+"guesses": [
+"lemon",
+"orange",
+"grapefruit"
+],
+"evidence": "",
+"box_2d": [
+826,
+269,
+866,
+335
+]
+},
+{
+"name": "tomatoes",
+"status": "sure",
+"guesses": [],
+"evidence": "",
+"box_2d": [
+749,
+375,
+849,
+532
+]
+}
+]
